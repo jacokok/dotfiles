@@ -11,7 +11,7 @@ hl.config({
 -- https://wiki.hypr.land/Configuring/Basics/Variables/#decoration
  hl.config({
    decoration = {
-     rounding = 12,
+     rounding = 6,
    },
  })
 
