@@ -3,8 +3,8 @@
 -- https://wiki.hypr.land/Configuring/Basics/Variables/#general
 hl.config({
    general = {
-     gaps_in = 2,
-     gaps_out = 2,
+     -- gaps_in = 2,
+     -- gaps_out = 2,
    },
  })
 
