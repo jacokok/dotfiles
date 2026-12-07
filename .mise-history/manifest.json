@@ -96,6 +96,18 @@
       ]
     },
     {
+      "path": "home/.config/hypr/hypridle.conf",
+      "autosave": true,
+      "encrypt": false,
+      "variants": [
+        {
+          "os": [],
+          "profile": "omarchy",
+          "default": false
+        }
+      ]
+    },
+    {
       "path": "home/.config/hypr/hyprland.lua",
       "autosave": true,
       "encrypt": false,
